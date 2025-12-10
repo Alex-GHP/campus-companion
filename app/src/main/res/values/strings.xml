@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Campus Companion</string>
+    <string name="login_title">Campus Companion</string>
+    <string name="login_subtitle">Planifică-ți ziua de student</string>
+    <string name="hint_name">Nume</string>
+    <string name="hint_email">Email (opțional)</string>
+    <string name="hint_password">Parolă (demo)</string>
+    <string name="action_login">Continuă</string>
+    <string name="home_greeting">Bun venit, %1$s!</string>
+    <string name="home_subtitle">Notează lucrurile importante și ține-le la îndemână.</string>
+    <string name="home_go_notes">Vezi notițele</string>
+    <string name="notes_title">Notițe rapide</string>
+    <string name="notes_empty">Nu ai încă notițe. Adaugă una nouă!</string>
+    <string name="notes_add">Adaugă notiță</string>
+    <string name="note_title_label">Titlu</string>
+    <string name="note_body_label">Detalii</string>
+    <string name="action_save">Salvează</string>
+    <string name="menu_home">Acasă</string>
+    <string name="menu_notes">Note</string>
+    <string name="menu_logout">Deconectare</string>
+    <string name="logout_message">Sigur vrei să ieși?</string>
+    <string name="logout_yes">Da</string>
+    <string name="logout_no">Nu</string>
+</resources>
+
